@@ -28,6 +28,30 @@
       "created_at": "2026-12-06T06:38:22.539Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "af390670-8975-4fb9-8b75-40d589198e32",
+      "role": "user",
+      "content": "چرا فارسی تایپ نمیکنی ؟",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T06:38:25.753Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "768987ed-c4d3-41ec-b694-611f3f2437e5",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity, because it is not currently available in your location.\nEligibility check failed: Your current account is not eligible for Antigravity, because it is not currently available in your location.",
+      "status": "error",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "af390670-8975-4fb9-8b75-40d589198e32",
+      "created_at": "2026-12-06T06:38:28.266Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
