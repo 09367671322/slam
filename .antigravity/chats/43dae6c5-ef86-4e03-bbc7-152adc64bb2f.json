@@ -52,6 +52,18 @@
       "created_at": "2026-12-06T06:38:28.266Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "a1809b98-2ef9-4017-a2be-881e498f0b9a",
+      "role": "user",
+      "content": "مشکلت چیه فارسی چت نمی‌کنی",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T06:39:41.855Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
